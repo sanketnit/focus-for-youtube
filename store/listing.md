@@ -10,7 +10,9 @@
 
 Open YouTube for the video you came for, and nothing else.
 
-Always hidden:
+One switch turns focus mode on or off.
+
+Hidden while focus mode is on:
 - The home feed
 - Recommended videos beside and at the end of a video
 - Shorts
@@ -27,7 +29,7 @@ Focus for YouTube collects no data. It is an independent project, not affiliated
 
 **Single purpose:** Remove distracting content from YouTube pages.
 
-**`storage` permission:** Saves which optional items the user chose to hide.
+**`storage` permission:** Saves whether focus mode is on and which optional items the user chose to hide.
 
 **Host access (www.youtube.com):** Needed to hide page elements on YouTube.
 

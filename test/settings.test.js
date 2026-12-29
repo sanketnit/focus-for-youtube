@@ -8,6 +8,11 @@ test('missing settings fall back to defaults', () => {
   assert.equal(s.hide.autoplay, true);
 });
 
+test('focus is on unless it was switched off', () => {
+  assert.equal(YTF.withDefaults({}).enabled, true);
+  assert.equal(YTF.withDefaults({ enabled: false }).enabled, false);
+});
+
 test('unknown keys and junk in storage are ignored', () => {
   const s = YTF.withDefaults({ hide: { 'bad name"': false, explore: 'no' } });
   assert.deepEqual(Object.keys(s.hide), Object.keys(YTF.DEFAULTS.hide));

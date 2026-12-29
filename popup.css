@@ -23,16 +23,22 @@ body {
 
 header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
 h1 { flex: 1; font-size: 16px; font-weight: 650; }
-.badge {
-  display: flex; align-items: center; gap: 6px;
-  padding: 4px 10px; border-radius: 999px;
-  background: var(--surface); font-size: 12px; font-weight: 600;
-}
-.badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #3ecf8e; }
 
 .hero { padding: 18px; border-radius: 18px; background: var(--accent); color: var(--accent-ink); }
-.hero h2 { font-size: 20px; line-height: 1.25; letter-spacing: -0.01em; }
-.hero p { margin-top: 4px; font-size: 13px; }
+.master { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; }
+.title { display: block; font-size: 20px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; }
+.subtitle { display: block; margin-top: 2px; font-size: 13px; }
+.master input[role="switch"] { width: 60px; height: 34px; background: #4a4a52; }
+.master input[role="switch"]::after { width: 28px; height: 28px; }
+.master input[role="switch"]:checked { background: var(--accent-ink); }
+.master input[role="switch"]:checked::after { transform: translateX(26px); }
+.master input[role="switch"]:focus-visible { outline-color: currentColor; }
+.off .hero { background: var(--surface); color: var(--text); }
+.off .hero li { background: #ffffff0f; color: var(--muted); text-decoration: line-through; }
+.off .card, .off .section-title { opacity: 0.45; }
+.off .row { cursor: default; }
+.off .row:hover { background: none; }
+.off .row input { cursor: default; }
 .hero ul { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; list-style: none; }
 .hero li { padding: 4px 10px; border-radius: 999px; background: #1d174018; font-size: 12px; font-weight: 600; }
 
@@ -68,6 +74,8 @@ input[role="switch"]:focus-visible { outline: 2px solid var(--accent); outline-o
 /* Added after the saved state is shown, so switches do not slide on open. */
 .ready input[role="switch"] { transition: background-color 200ms var(--ease); }
 .ready input[role="switch"]::after { transition: transform 200ms var(--ease); }
+.ready .hero { transition: background-color 240ms var(--ease), color 240ms var(--ease); }
+.ready .card, .ready .section-title { transition: opacity 240ms var(--ease); }
 
 .footer { margin-top: 12px; color: var(--muted); font-size: 12px; text-align: center; }
 

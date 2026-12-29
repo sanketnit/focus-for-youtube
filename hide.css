@@ -1,12 +1,12 @@
 
 /* Home feed */
-ytd-browse[page-subtype="home"] > ytd-two-column-browse-results-renderer,
-ytd-browse[page-subtype="home"] #header,
-ytd-browse[page-subtype="home"] #frosted-glass {
+html:not([data-ytf-off]) ytd-browse[page-subtype="home"] > ytd-two-column-browse-results-renderer,
+html:not([data-ytf-off]) ytd-browse[page-subtype="home"] #header,
+html:not([data-ytf-off]) ytd-browse[page-subtype="home"] #frosted-glass {
   display: none !important;
 }
 
-ytd-browse[page-subtype="home"]::before {
+html:not([data-ytf-off]) ytd-browse[page-subtype="home"]::before {
   content: "Focus mode is on. Search for what you came for.";
   display: block;
   width: 100%;
@@ -17,58 +17,58 @@ ytd-browse[page-subtype="home"]::before {
 }
 
 /* Watch page: recommendations */
-ytd-watch-flexy #related,
-ytd-watch-next-secondary-results-renderer {
+html:not([data-ytf-off]) ytd-watch-flexy #related,
+html:not([data-ytf-off]) ytd-watch-next-secondary-results-renderer {
   display: none !important;
 }
 
 /* Collapse the side column unless a playlist, live chat or panel such as the transcript needs it */
-ytd-watch-flexy:not(:has(ytd-playlist-panel-renderer#playlist:not([hidden]), ytd-live-chat-frame, ytd-engagement-panel-section-list-renderer[visibility="ENGAGEMENT_PANEL_VISIBILITY_EXPANDED"])) #secondary {
+html:not([data-ytf-off]) ytd-watch-flexy:not(:has(ytd-playlist-panel-renderer#playlist:not([hidden]), ytd-live-chat-frame, ytd-engagement-panel-section-list-renderer[visibility="ENGAGEMENT_PANEL_VISIBILITY_EXPANDED"])) #secondary {
   display: none !important;
 }
 
 /* Suggestions drawn over the player */
-.ytp-endscreen-content,
-.ytp-ce-element,
-.ytp-pause-overlay,
-.ytp-fullscreen-grid,
-.ytp-modern-videowall-still,
-.ytp-autonav-endscreen,
-.ytp-suggestion-set {
+html:not([data-ytf-off]) .ytp-endscreen-content,
+html:not([data-ytf-off]) .ytp-ce-element,
+html:not([data-ytf-off]) .ytp-pause-overlay,
+html:not([data-ytf-off]) .ytp-fullscreen-grid,
+html:not([data-ytf-off]) .ytp-modern-videowall-still,
+html:not([data-ytf-off]) .ytp-autonav-endscreen,
+html:not([data-ytf-off]) .ytp-suggestion-set {
   display: none !important;
 }
 
 /* Shorts */
-ytd-guide-entry-renderer:has(a[title="Shorts"]),
-ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]),
-ytd-rich-shelf-renderer[is-shorts],
-ytd-reel-shelf-renderer,
-grid-shelf-view-model:has(a[href^="/shorts/"]),
-ytd-video-renderer:has(a[href^="/shorts/"]),
-ytd-rich-item-renderer:has(a[href^="/shorts/"]),
-ytd-grid-video-renderer:has(a[href^="/shorts/"]),
-yt-tab-shape[tab-title="Shorts"] {
+html:not([data-ytf-off]) ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html:not([data-ytf-off]) ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]),
+html:not([data-ytf-off]) ytd-rich-shelf-renderer[is-shorts],
+html:not([data-ytf-off]) ytd-reel-shelf-renderer,
+html:not([data-ytf-off]) grid-shelf-view-model:has(a[href^="/shorts/"]),
+html:not([data-ytf-off]) ytd-video-renderer:has(a[href^="/shorts/"]),
+html:not([data-ytf-off]) ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html:not([data-ytf-off]) ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+html:not([data-ytf-off]) yt-tab-shape[tab-title="Shorts"] {
   display: none !important;
 }
 
 /* Unrelated blocks in search results */
-ytd-search ytd-shelf-renderer,
-ytd-search ytd-horizontal-card-list-renderer {
+html:not([data-ytf-off]) ytd-search ytd-shelf-renderer,
+html:not([data-ytf-off]) ytd-search ytd-horizontal-card-list-renderer {
   display: none !important;
 }
 
 /* Comments */
-html:not([data-ytf-show-comments]) ytd-comments#comments {
+html:not([data-ytf-off]):not([data-ytf-show-comments]) ytd-comments#comments {
   display: none !important;
 }
 
 /* Explore and Trending links */
-html:not([data-ytf-show-explore]) ytd-guide-section-renderer:has(a[href^="/feed/trending"], a[href^="/gaming"], a[href="/feed/storefront"]),
-html:not([data-ytf-show-explore]) ytd-guide-entry-renderer:has(a[href^="/feed/trending"], a[href="/feed/explore"]) {
+html:not([data-ytf-off]):not([data-ytf-show-explore]) ytd-guide-section-renderer:has(a[href^="/feed/trending"], a[href^="/gaming"], a[href="/feed/storefront"]),
+html:not([data-ytf-off]):not([data-ytf-show-explore]) ytd-guide-entry-renderer:has(a[href^="/feed/trending"], a[href="/feed/explore"]) {
   display: none !important;
 }
 
 /* Notification bell */
-html:not([data-ytf-show-notifications]) ytd-notification-topbar-button-renderer {
+html:not([data-ytf-off]):not([data-ytf-show-notifications]) ytd-notification-topbar-button-renderer {
   display: none !important;
 }

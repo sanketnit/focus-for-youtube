@@ -11,6 +11,7 @@ Chrome extension that hides the home feed, recommendations and Shorts. Not affil
 After editing a file, click the reload icon on the extension's card, then reload YouTube.
 
 ## Notes
+- The main switch in the popup turns focus mode off until you turn it back on. The toolbar icon is grey while it is off.
 - The autoplay switch turns YouTube's own autoplay off. Allowing it again does not turn autoplay back on; use the player's toggle.
 - The expanded sidebar matches the Shorts entry by its English title.
 - If YouTube changes its page layout, update the selectors in `hide.css`.

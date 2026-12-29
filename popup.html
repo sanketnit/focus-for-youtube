@@ -9,12 +9,16 @@
   <header>
     <img src="icons/icon128.png" alt="" width="32" height="32">
     <h1>Focus for YouTube</h1>
-    <span class="badge">On</span>
   </header>
 
   <section class="hero">
-    <h2>Distractions are hidden</h2>
-    <p>Always off while the extension is on:</p>
+    <label class="master">
+      <span>
+        <span class="title" id="state-title">Focus is on</span>
+        <span class="subtitle" id="state-text">Distractions are hidden</span>
+      </span>
+      <input type="checkbox" role="switch" id="enabled" aria-label="Focus mode">
+    </label>
     <ul>
       <li>Home feed</li>
       <li>Recommendations</li>
